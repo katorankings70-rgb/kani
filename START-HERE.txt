@@ -1,0 +1,6 @@
+KVCC website
+1. EXTRACT (unzip) this whole folder first. Do not open index.html from inside the zip, the pages link to each other and need to sit in the same folder.
+2. Double-click index.html to preview. Use the menu to move between pages.
+3. To put it online, upload every file in this folder to your host (see SETUP.md).
+Each page already contains its own styles and scripts. kvcc-config.js holds your Supabase settings.
+Note: this version of the site has no photos or pictures. Only the small icons and social logos on buttons remain.
